@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AlumniClub - Login</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Poppins', Arial, sans-serif;
+            background: #eef4ff;
+        }
+
+        .login-page {
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 45% 55%;
+        }
+
+        /* LEFT BLUE AREA */
+
+        .login-left {
+            background: linear-gradient(135deg, #142f68, #2563eb);
+            color: white;
+            padding: 50px 65px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .logo {
+            position: absolute;
+            top: 45px;
+            left: 55px;
+
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .welcome-text {
+            max-width: 480px;
+        }
+
+        .welcome-text h1 {
+            font-size: 42px;
+            line-height: 1.25;
+            margin-bottom: 20px;
+        }
+
+        .welcome-text p {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #e8efff;
+        }
+
+        .features {
+            margin-top: 30px;
+        }
+
+        .features p {
+            margin: 14px 0;
+            font-size: 14px;
+        }
+
+        /* RIGHT AREA */
+
+        .login-right {
+            background: #eef4ff;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            padding: 40px;
+        }
+
+        .login-card {
+            width: 100%;
+            max-width: 450px;
+
+            background: white;
+
+            padding: 40px;
+
+            border-radius: 18px;
+
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+        }
+
+        .login-card h2 {
+            margin: 0 0 8px;
+
+            text-align: center;
+
+            font-size: 28px;
+            color: #111827;
+        }
+
+        .login-card .subtitle {
+            text-align: center;
+
+            color: #64748b;
+
+            font-size: 13px;
+
+            margin-bottom: 30px;
+        }
+
+        label {
+            display: block;
+
+            margin-bottom: 8px;
+
+            font-size: 13px;
+            font-weight: 600;
+
+            color: #334155;
+        }
+
+        input {
+            width: 100%;
+
+            height: 50px;
+
+            padding: 0 15px;
+
+            margin-bottom: 20px;
+
+            border: 1px solid #d5ddeb;
+
+            border-radius: 9px;
+
+            outline: none;
+
+            font-family: inherit;
+            font-size: 13px;
+        }
+
+        input:focus {
+            border-color: #2563eb;
+        }
+
+        .password-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .password-row label {
+            margin: 0;
+        }
+
+        .forgot {
+            color: #2563eb;
+
+            font-size: 12px;
+
+            font-weight: 600;
+
+            text-decoration: none;
+        }
+
+        .remember {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+
+            font-size: 12px;
+
+            color: #64748b;
+
+            margin-bottom: 20px;
+        }
+
+        .remember input {
+            width: auto;
+            height: auto;
+            margin: 0;
+        }
+
+        .login-btn {
+            width: 100%;
+
+            height: 50px;
+
+            border: none;
+
+            border-radius: 9px;
+
+            background: #2563eb;
+
+            color: white;
+
+            font-family: inherit;
+
+            font-size: 14px;
+
+            font-weight: 600;
+
+            cursor: pointer;
+
+            text-decoration: none;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+        }
+
+        .login-btn:hover {
+            background: #1d4ed8;
+        }
+
+        .register-text {
+            margin-top: 25px;
+
+            text-align: center;
+
+            color: #64748b;
+
+            font-size: 12px;
+        }
+
+        .register-text a {
+            color: #2563eb;
+
+            font-weight: 600;
+
+            text-decoration: none;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 800px) {
+
+            .login-page {
+                grid-template-columns: 1fr;
+            }
+
+            .login-left {
+                display: none;
+            }
+
+            .login-right {
+                min-height: 100vh;
+                padding: 20px;
+            }
+
+            .login-card {
+                max-width: 450px;
+            }
+        }
+    </style>
+</head>
+
+
+<body>
+
+    <div class="login-page">
+
+        <!-- LEFT -->
+
+        <div class="login-left">
+
+            <div class="logo">
+                🎓 AlumniClub
+            </div>
+
+            <div class="welcome-text">
+
+                <h1>
+                    Connect.<br>
+                    Grow. Give Back.
+                </h1>
+
+                <p>
+                    Connect with alumni, discover career opportunities
+                    and grow your professional network.
+                </p>
+
+                <div class="features">
+
+                    <p>👥 Connect with Alumni</p>
+
+                    <p>💼 Find Jobs & Internships</p>
+
+                    <p>🎓 Get Mentorship</p>
+
+                    <p>📅 Join Alumni Events</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT -->
+
+        <div class="login-right">
+
+            <div class="login-card">
+
+                <h2>
+                    Welcome Back! 👋
+                </h2>
+
+                <p class="subtitle">
+                    Login to connect with your alumni community.
+                </p>
+
+
+                <label>
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    placeholder="Enter your email"
+                >
+
+
+                <div class="password-row">
+
+                    <label>
+                        Password
+                    </label>
+
+                    <a
+                        href="forgot-password.html"
+                        class="forgot"
+                    >
+                        Forgot Password?
+                    </a>
+
+                </div>
+
+                <input
+                    type="password"
+                    placeholder="Enter your password"
+                >
+
+
+                <label class="remember">
+
+                    <input type="checkbox">
+
+                    Remember me
+
+                </label>
+
+
+                <a
+                    href="dashboard.html"
+                    class="login-btn"
+                >
+                    Login
+                </a>
+
+
+                <p class="register-text">
+
+                    Don't have an account?
+
+                    <a href="register.html">
+                        Create Account
+                    </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AlumniClub - Reports</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+
+       <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            🎓 AlumniClub
+        </div>
+
+
+        <nav>
+
+            <a href="dashboard.html" class="active">
+                🏠 Dashboard
+            </a>
+
+            <a href="alumni.html">
+                👥 Alumni
+            </a>
+
+            <a href="events.html">
+                📅 Events
+            </a>
+
+            <a href="jobs.html">
+                💼 Jobs
+            </a>
+
+            <a href="mentorship.html">
+                🎓 Mentorship
+            </a>
+
+            <a href="messages.html">
+                💬 Messages
+            </a>
+
+            <a href="ai.html">
+                🤖 AI Assistant
+            </a>
+
+            <a href="notifications.html">
+                🔔 Notifications
+            </a>
+
+            <a href="reports.html">
+                📊 Reports
+            </a>
+
+        </nav>
+
+
+        <div class="bottom-menu">
+
+            <a href="admin.html">
+
+         📊 Admin Dashboard
+         
+            </a>
+
+            <a href="settings.html">
+                ⚙ Settings
+            </a>
+
+            <a href="index.html">
+                🚪 Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- MAIN -->
+
+    <main class="main">
+
+
+        <!-- HEADER -->
+
+        <header class="header">
+
+            <div>
+
+                <h1>
+                    Reports & Analytics
+                </h1>
+
+                <p>
+                    Track alumni engagement and platform activities.
+                </p>
+
+            </div>
+
+
+            <div class="profile">
+
+                <span class="notification">
+                    🔔
+                </span>
+
+                <img
+                    src="https://i.pravatar.cc/100?img=12"
+                    alt="Profile"
+                >
+
+                <div>
+
+                    <strong>
+                        Shafin Fardin
+                    </strong>
+
+                    <small>
+                        Student
+                    </small>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- REPORT CONTROLS -->
+
+        <section class="report-controls">
+
+            <div>
+
+                <h2>
+                    Alumni Engagement Report
+                </h2>
+
+                <p>
+                    Overview of alumni activities and engagement.
+                </p>
+
+            </div>
+
+
+            <div class="report-actions">
+
+                <select>
+
+                    <option>
+                        Last 30 Days
+                    </option>
+
+                    <option>
+                        Last 7 Days
+                    </option>
+
+                    <option>
+                        Last 3 Months
+                    </option>
+
+                    <option>
+                        This Year
+                    </option>
+
+                </select>
+
+
+                <button>
+                    📥 Export Report
+                </button>
+
+                <button class="generate-report">
+                    ✨ Generate Report
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- STATISTICS -->
+
+        <section class="report-stats">
+
+
+            <div class="report-stat-card">
+
+                <div class="report-stat-icon blue">
+                    👥
+                </div>
+
+                <div>
+
+                    <p>
+                        Total Alumni
+                    </p>
+
+                    <h2>
+                        2,458
+                    </h2>
+
+                    <span class="positive">
+                        ↑ 12.5%
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="report-stat-card">
+
+                <div class="report-stat-icon green">
+                    🟢
+                </div>
+
+                <div>
+
+                    <p>
+                        Active Alumni
+                    </p>
+
+                    <h2>
+                        1,842
+                    </h2>
+
+                    <span class="positive">
+                        ↑ 8.4%
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="report-stat-card">
+
+                <div class="report-stat-icon purple">
+                    📅
+                </div>
+
+                <div>
+
+                    <p>
+                        Events Organized
+                    </p>
+
+                    <h2>
+                        36
+                    </h2>
+
+                    <span class="positive">
+                        ↑ 5.2%
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="report-stat-card">
+
+                <div class="report-stat-icon orange">
+                    💼
+                </div>
+
+                <div>
+
+                    <p>
+                        Job Opportunities
+                    </p>
+
+                    <h2>
+                        128
+                    </h2>
+
+                    <span class="positive">
+                        ↑ 15.7%
+                    </span>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- CHART AREA -->
+
+        <section class="report-grid">
+
+
+            <!-- ENGAGEMENT -->
+
+            <div class="report-card">
+
+                <div class="report-card-header">
+
+                    <div>
+
+                        <h2>
+                            Alumni Engagement
+                        </h2>
+
+                        <p>
+                            Monthly platform activity
+                        </p>
+
+                    </div>
+
+                    <span>
+                        2026
+                    </span>
+
+                </div>
+
+
+                <div class="bar-chart">
+
+                    <div class="bar-item">
+                        <div class="bar" style="height:45%;"></div>
+                        <span>Jan</span>
+                    </div>
+
+                    <div class="bar-item">
+                        <div class="bar" style="height:58%;"></div>
+                        <span>Feb</span>
+                    </div>
+
+                    <div class="bar-item">
+                        <div class="bar" style="height:50%;"></div>
+                        <span>Mar</span>
+                    </div>
+
+                    <div class="bar-item">
+                        <div class="bar" style="height:70%;"></div>
+                        <span>Apr</span>
+                    </div>
+
+                    <div class="bar-item">
+                        <div class="bar" style="height:65%;"></div>
+                        <span>May</span>
+                    </div>
+
+                    <div class="bar-item">
+                        <div class="bar" style="height:82%;"></div>
+                        <span>Jun</span>
+                    </div>
+
+                    <div class="bar-item">
+                        <div class="bar" style="height:76%;"></div>
+                        <span>Jul</span>
+                    </div>
+
+                    <div class="bar-item">
+                        <div class="bar" style="height:90%;"></div>
+                        <span>Aug</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ACTIVITY -->
+
+            <div class="report-card">
+
+                <div class="report-card-header">
+
+                    <div>
+
+                        <h2>
+                            Activity Summary
+                        </h2>
+
+                        <p>
+                            Platform activities
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="activity-row">
+
+                    <div>
+                        <span class="activity-dot blue-dot"></span>
+                        Profile Updates
+                    </div>
+
+                    <strong>
+                        486
+                    </strong>
+
+                </div>
+
+
+                <div class="activity-row">
+
+                    <div>
+                        <span class="activity-dot green-dot"></span>
+                        Event Registrations
+                    </div>
+
+                    <strong>
+                        326
+                    </strong>
+
+                </div>
+
+
+                <div class="activity-row">
+
+                    <div>
+                        <span class="activity-dot purple-dot"></span>
+                        Mentorship Requests
+                    </div>
+
+                    <strong>
+                        184
+                    </strong>
+
+                </div>
+
+
+                <div class="activity-row">
+
+                    <div>
+                        <span class="activity-dot orange-dot"></span>
+                        Job Applications
+                    </div>
+
+                    <strong>
+                        267
+                    </strong>
+
+                </div>
+
+
+                <div class="activity-row">
+
+                    <div>
+                        <span class="activity-dot red-dot"></span>
+                        New Connections
+                    </div>
+
+                    <strong>
+                        592
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- AI REPORT -->
+
+        <section class="ai-report-box">
+
+            <div class="ai-report-icon">
+                🤖
+            </div>
+
+
+            <div>
+
+                <h2>
+                    AI Generated Insights
+                </h2>
+
+                <p>
+                    Alumni engagement increased significantly this month.
+                    Event participation and mentorship activities are
+                    showing the highest growth. Consider organizing more
+                    networking events to improve engagement.
+                </p>
+
+            </div>
+
+
+            <button>
+                Generate New
+            </button>
+
+        </section>
+
+
+
+        <footer>
+
+            © 2026 AlumniClub |
+            Alumni Engagement Platform
+
+        </footer>
+
+
+    </main>
+
+
+</body>
+
+</html>
